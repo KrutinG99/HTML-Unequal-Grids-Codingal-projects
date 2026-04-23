@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aligning Whole Boxes</title>
+<style>
+  .my-box {
+    width: 200px; /* Let's give our box a size so we can see it move */
+    height: 100px; /* And a height */
+    border: 2px solid purple; /* Make it easy to spot! */
+    background-color: #e0e0ff; /* Light purple background */
+    padding: 10px;
+    margin-bottom: 20px; /* Space between boxes */
+  }
+
+  /* Style for a box on the LEFT */
+  .box-left {
+    margin-right: auto; /* Pushes it to the left */
+  }
+
+  /* Style for a box in the CENTER */
+  .box-center {
+    margin: 0 auto; /* This is the magic for centering a whole box */
+  }
+
+  /* Style for a box on the RIGHT */
+  .box-right {
+    margin-left: auto; /* Pushes it to the right */
+  }
+</style>
+</head>
+<body>
+
+  <h1>Aligning Whole Boxes (Divs)</h1>
+
+  <div class="my-box box-left">
+    This box is on the **left**.
+  </div>
+
+  <div class="my-box box-center">
+    This box is in the **center**.
+  </div>
+
+  <div class="my-box box-right">
+    This box is on the **right**.
+  </div>
+
+</body>
+</html>
